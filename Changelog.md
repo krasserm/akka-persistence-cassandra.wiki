@@ -1,7 +1,7 @@
 ### Changes between 0.3.2 and 0.3.3
 
-[#15](https://github.com/krasserm/akka-persistence-cassandra/issues/15). Configured write consistency levels are ignored. Thanks to [pwilby](https://github.com/pwilby). 
-[#14](https://github.com/krasserm/akka-persistence-cassandra/pull/14). Make Cassandra ports configurable. Thanks to [snovgorodtsev](https://github.com/snovgorodtsev).
+- [#15](https://github.com/krasserm/akka-persistence-cassandra/issues/15). Configured write consistency levels are ignored. Thanks to [pwilby](https://github.com/pwilby). 
+- [#14](https://github.com/krasserm/akka-persistence-cassandra/pull/14). Make Cassandra ports configurable. Thanks to [snovgorodtsev](https://github.com/snovgorodtsev).
 
 ### Changes between 0.3.1 and 0.3.2
 
