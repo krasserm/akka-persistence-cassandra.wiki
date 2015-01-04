@@ -1,3 +1,4 @@
+- [0.3.6](https://github.com/krasserm/akka-persistence-cassandra/issues?q=milestone%3A0.3.6+is%3Aclosed)
 - [0.3.5](https://github.com/krasserm/akka-persistence-cassandra/issues?q=milestone%3A0.3.5+is%3Aclosed)
 - [0.3.4](https://github.com/krasserm/akka-persistence-cassandra/issues?q=milestone%3A0.3.4+is%3Aclosed)
 - [older](Changelog)
